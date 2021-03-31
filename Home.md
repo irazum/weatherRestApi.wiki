@@ -1,1 +1,1 @@
-Welcome to the weatherRestApi wiki!
+## Welcome to the weatherRestApi documentation!

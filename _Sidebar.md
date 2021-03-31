@@ -1,8 +1,8 @@
 [Home](home)
 ### Start
-#### [Get started](Get started)	 
+#### [Get started](Get-started)	 
 
 ### Requests
-[Current Weather](Examples)
+ [Current Weather](Current-Weather)
 
-[Weather Forecast](Features)	
+ [Weather Forecast](Current-Weather)	

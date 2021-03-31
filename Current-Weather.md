@@ -2,10 +2,10 @@
 #### API call
 ---
 ```
-api.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}
+api.openweathermap.org/data/2.5/weather?q={city name}
 ```
 ```
-api.openweathermap.org/data/2.5/weather?q={city name},{state code},{country code}&appid={API key}
+api.openweathermap.org/data/2.5/weather?q={city name},{country code}
 ```
 #### Parameters
 ---
@@ -81,15 +81,15 @@ for the city or location chosen. Only really measured or calculated data is disp
 * `coord`
     * `coord.lon` City geo location, longitude
     * `coord.lat` City geo location, latitude
-* `weather` (more info Weather condition codes)
+* `weather`
     * `weather.id` Weather condition id
     * `weather.main` Group of weather parameters (Rain, Snow, Extreme etc.)
-    * `weather.description` Weather condition within the group. You can get the output in your language. Learn more
+    * `weather.description` Weather condition within the group. You can get the output in your language. 
     * `weather.icon` Weather icon id
 * `base` Internal parameter
 * `main`
     * `main.temp` Temperature. Unit Default: Kelvin, Metric: Celsius, Imperial: Fahrenheit.
-    * `main.feels_like` Temperature. This temperature parameter accounts for the human perception of weather. Unit Default: Kelvin, Metric: Celsius, Imperial: Fahrenheit.
+    * `main.feels_like` Temperature. This temperature parameter accounts for the human perception of weather. Unit Default: Metric: Celsius, Imperial: Fahrenheit.
     * `main.pressure` Atmospheric pressure (on the sea level, if there is no sea_level or grnd_level data), hPa
     * `main.humidity` Humidity, %
     * `main.temp_min` Minimum temperature at the moment. This is minimal currently observed temperature (within large megalopolises and urban areas). Unit Default: Metric: Celsius, Imperial: Fahrenheit.

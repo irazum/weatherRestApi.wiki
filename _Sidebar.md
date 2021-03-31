@@ -1,6 +1,6 @@
 [Home](home)
 ### Start
-#### [Quick start](Quick-start)	 
+#### [Get started](Get started)	 
 
 ### Requests
 [Current Weather](Examples)

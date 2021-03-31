@@ -100,10 +100,10 @@ for the city or location chosen. Only really measured or calculated data is disp
 * `list`
     * `list.dt` Time of data forecasted, unix, UTC
     * `list.main`
-        * `list.main.temp` Temperature. Unit Default: Kelvin, Metric: Celsius, Imperial: Fahrenheit.
-        * `list.main.feels_like` This temperature parameter accounts for the human perception of weather. Unit Default: Kelvin, Metric: Celsius, Imperial: Fahrenheit.
-        * `list.main.temp_min` Minimum temperature at the moment of calculation. This is minimal forecasted temperature (within large megalopolises and urban areas), use this parameter optionally. Unit Default: Kelvin, Metric: Celsius, Imperial: Fahrenheit.
-        * `list.main.temp_max` Maximum temperature at the moment of calculation. This is maximal forecasted temperature (within large megalopolises and urban areas), use this parameter optionally. Unit Default: Kelvin, Metric: Celsius, Imperial: Fahrenheit.
+        * `list.main.temp` Temperature. Unit Default: Metric: Celsius, Imperial: Fahrenheit.
+        * `list.main.feels_like` This temperature parameter accounts for the human perception of weather. Unit Default: Metric: Celsius, Imperial: Fahrenheit.
+        * `list.main.temp_min` Minimum temperature at the moment of calculation. This is minimal forecasted temperature (within large megalopolises and urban areas), use this parameter optionally. Unit Default: Metric: Celsius, Imperial: Fahrenheit.
+        * `list.main.temp_max` Maximum temperature at the moment of calculation. This is maximal forecasted temperature (within large megalopolises and urban areas), use this parameter optionally. Unit Default: Metric: Celsius, Imperial: Fahrenheit.
         * `list.main.pressure` Atmospheric pressure on the sea level by default, hPa
         * `list.main.sea_level` Atmospheric pressure on the sea level, hPa
         * `list.main.grnd_level` Atmospheric pressure on the ground level, hPa
@@ -112,7 +112,7 @@ for the city or location chosen. Only really measured or calculated data is disp
     * `list.weather`
         * `list.weather.id Weather` condition id
         * `list.weather.main` Group of weather parameters (Rain, Snow, Extreme etc.)
-        * `list.weather.description` Weather condition within the group. You can get the output in your language. Learn more.
+        * `list.weather.description` Weather condition within the group. You can get the output in your language.
         * `list.weather.icon` Weather icon id
     * `list.clouds`
         * `list.clouds.all` Cloudiness, %

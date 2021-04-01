@@ -1,5 +1,12 @@
 # Registration
-## Send POST request with json-data: 
+## Send POST request with json-data
+#### API call
+---
+```
+hostname/register/
+```
+#### POST data
+---
 * username
 * email
 * password
@@ -19,7 +26,15 @@ example of required json data:
 * json data with details about problem
 
 ## Get token
-if you have lost your token you can get the token. You should to send post request to `/get-token/` url with your username and password in body of json-format like this:
+if you have lost your token you can get the token. You should to send post request to `/get-token/` url with your username and password in body of json-format.
+#### API call
+---
+```
+hostname/get-token/
+```
+#### POST data
+* username
+* password
 ```
 {
 	"username": "<your_username>",

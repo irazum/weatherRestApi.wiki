@@ -25,8 +25,8 @@ hostname/api/weather?city={city name},{state code},{country code}
 for the city or location chosen. Only really measured or calculated data is displayed in API response.*
 
 #### JSON
-
-<details><summary> Example of API response </summary>
+Example of API response:
+<details><summary> http://127.0.0.1:8000/api/weather/?city=Mountain View,US&units=imperial&lang=en</summary>
 <p>
 
 ```

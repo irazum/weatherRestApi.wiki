@@ -27,68 +27,64 @@ for the city or location chosen. Only really measured or calculated data is disp
 
 #### JSON
 Example of API response
-<details><summary> http://127.0.0.1:8000/api/weather/?city=London,GB&units=imperial&lang=en </summary>
+<details><summary> http://127.0.0.1:8000/api/weather/?city=London&lang=ru&cnt=1 </summary>
 <p>
 
 ```
 {
-  "cod": "200",
-  "message": 0,
-  "cnt": 40,
-  "list": [
-    {
-      "dt": 1596564000,
-      "main": {
-        "temp": 293.55,
-        "feels_like": 293.13,
-        "temp_min": 293.55,
-        "temp_max": 294.05,
-        "pressure": 1013,
-        "sea_level": 1013,
-        "grnd_level": 976,
-        "humidity": 84,
-        "temp_kf": -0.5
-      },
-      "weather": [
+    "cod": "200",
+    "message": 0,
+    "cnt": 1,
+    "list": [
         {
-          "id": 500,
-          "main": "Rain",
-          "description": "light rain",
-          "icon": "10d"
+            "dt": 1617278400,
+            "main": {
+                "temp": 13.71,
+                "feels_like": 12.78,
+                "temp_min": 13.71,
+                "temp_max": 15.16,
+                "pressure": 1026,
+                "sea_level": 1026,
+                "grnd_level": 1022,
+                "humidity": 63,
+                "temp_kf": -1.45
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "переменная облачность",
+                    "icon": "03d"
+                }
+            ],
+            "clouds": {
+                "all": 31
+            },
+            "wind": {
+                "speed": 5.22,
+                "deg": 54
+            },
+            "visibility": 10000,
+            "pop": 0,
+            "sys": {
+                "pod": "d"
+            },
+            "dt_txt": "2021-04-01 12:00:00"
         }
-      ],
-      "clouds": {
-        "all": 38
-      },
-      "wind": {
-        "speed": 4.35,
-        "deg": 309
-      },
-      "visibility": 10000,
-      "pop": 0.49,
-      "rain": {
-        "3h": 0.53
-      },
-      "sys": {
-        "pod": "d"
-      },
-      "dt_txt": "2020-08-04 18:00:00"
-    },
-
-    ...
-
-"city": {
-    "id": 2643743,
-    "name": "London",
-    "coord": {
-      "lat": 51.5073,
-      "lon": -0.1277
-    },
-    "country": "GB",
-    "timezone": 0,
-    "sunrise": 1578384285,
-    "sunset": 1578413272
-  }
+    ],
+    "city": {
+        "id": 2643743,
+        "name": "Лондон",
+        "coord": {
+            "lat": 51.5085,
+            "lon": -0.1257
+        },
+        "country": "GB",
+        "population": 1000000,
+        "timezone": 3600,
+        "sunrise": 1617255327,
+        "sunset": 1617301974
+    }
 }
 ```
 

@@ -7,6 +7,9 @@ hostname/api/weather/?city={city name}
 ```
 hostname/api/weather/?city={city name},{country code}
 ```
+```
+hostname/api/weather?city={city name},{state code},{country code}
+```
 #### Parameters
 ---
 

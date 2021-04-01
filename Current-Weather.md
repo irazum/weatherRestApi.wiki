@@ -2,10 +2,10 @@
 #### API call
 ---
 ```
-api.openweathermap.org/data/2.5/weather?q={city name}
+hostname/api/weather/?city={city name}
 ```
 ```
-api.openweathermap.org/data/2.5/weather?q={city name},{country code}
+hostname/api/weather/?city={city name},{country code}
 ```
 #### Parameters
 ---
@@ -13,7 +13,7 @@ api.openweathermap.org/data/2.5/weather?q={city name},{country code}
 | | | |
 |-|-|-|
 | **`city`** | *required* | City name, state code and country code divided by comma, use ISO 3166 country codes. |
-| **`units`** | *optional* | Units of measurement. `metric` (Сelsius) and `imperial` (Fahrenheit) units are available. If you do not use the units parameter, standard units will be applied by default.|
+| **`units`** | *optional* | Units of measurement. `metric` (Сelsius) and `imperial` (Fahrenheit) units are available. If you do not use the units parameter, standard units will be applied by default - metric.|
 | **`lang`** | *optional* | You can use this parameter to get some output data in your language, like weather state description. |
 
 ## Weather fields in API response
@@ -88,7 +88,7 @@ for the city or location chosen. Only really measured or calculated data is disp
     * `weather.icon` Weather icon id
 * `base` Internal parameter
 * `main`
-    * `main.temp` Temperature. Unit Default: Kelvin, Metric: Celsius, Imperial: Fahrenheit.
+    * `main.temp` Temperature. Metric: Celsius (Default), Imperial: Fahrenheit.
     * `main.feels_like` Temperature. This temperature parameter accounts for the human perception of weather. Unit Default: Metric: Celsius, Imperial: Fahrenheit.
     * `main.pressure` Atmospheric pressure (on the sea level, if there is no sea_level or grnd_level data), hPa
     * `main.humidity` Humidity, %

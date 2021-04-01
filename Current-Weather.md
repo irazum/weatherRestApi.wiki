@@ -26,54 +26,54 @@ for the city or location chosen. Only really measured or calculated data is disp
 
 #### JSON
 Example of API response:
-<details><summary> http://127.0.0.1:8000/api/weather/?city=Mountain View,US&units=imperial&lang=en</summary>
+<details><summary> http://127.0.0.1:8000/api/weather/?city=Mountain View,US&units=imperial&lang=ru</summary>
 <p>
 
 ```
 {
-  "coord": {
-    "lon": -122.08,
-    "lat": 37.39
-  },
-  "weather": [
-    {
-      "id": 800,
-      "main": "Clear",
-      "description": "clear sky",
-      "icon": "01d"
-    }
-  ],
-  "base": "stations",
-  "main": {
-    "temp": 282.55,
-    "feels_like": 281.86,
-    "temp_min": 280.37,
-    "temp_max": 284.26,
-    "pressure": 1023,
-    "humidity": 100
-  },
-  "visibility": 16093,
-  "wind": {
-    "speed": 1.5,
-    "deg": 350
-  },
-  "clouds": {
-    "all": 1
-  },
-  "dt": 1560350645,
-  "sys": {
-    "type": 1,
-    "id": 5122,
-    "message": 0.0139,
-    "country": "US",
-    "sunrise": 1560343627,
-    "sunset": 1560396563
-  },
-  "timezone": -25200,
-  "id": 420006353,
-  "name": "Mountain View",
-  "cod": 200
-}  
+    "coord": {
+        "lon": -122.0838,
+        "lat": 37.3861
+    },
+    "weather": [
+        {
+            "id": 800,
+            "main": "Clear",
+            "description": "ясно",
+            "icon": "01n"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 54.63,
+        "feels_like": 52.14,
+        "temp_min": 53.01,
+        "temp_max": 57,
+        "pressure": 1016,
+        "humidity": 50
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 1.99,
+        "deg": 118,
+        "gust": 2.48
+    },
+    "clouds": {
+        "all": 1
+    },
+    "dt": 1617274049,
+    "sys": {
+        "type": 1,
+        "id": 5122,
+        "country": "US",
+        "sunrise": 1617285188,
+        "sunset": 1617330640
+    },
+    "timezone": -25200,
+    "id": 5375480,
+    "name": "Маунтин-Вью",
+    "cod": 200
+}
 ```
 
 </p>

@@ -1,4 +1,4 @@
-# Register
+# Registration
 ## Send POST request with json-data: 
 * username
 * email

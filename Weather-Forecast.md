@@ -2,10 +2,13 @@
 #### API call
 ---
 ```
-api.openweathermap.org/data/2.5/forecast?q={city name}
+hostname/api/forecast?city={city name}
 ```
 ```
-api.openweathermap.org/data/2.5/forecast?q={city name},{country code}
+hostname/api/forecast?city={city name},{country code}
+```
+```
+hostname/api/forecast?city={city name},{state code},{country code}
 ```
 #### Parameters
 ---
